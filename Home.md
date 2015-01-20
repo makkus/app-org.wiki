@@ -2,6 +2,16 @@
 
 App-Org is a framework to manage, document and test applications installed on an HPC system.
 
+## Links
+
+ - *app-org* usage
+ - *app-org* source code
+ - creating a template
+ - example application repo
+ - example generated documentation page(s)
+
+## Description
+
 The heart of the system is a filesystem-tree that contains folders which represent applications. Within those folders are subfolders, where files and metadata related to this application are stored. This structure is used act as a central point of storage for everything application-related, and one can auto-generate user- (and possibly admin-) documentation, run test jobs, benchmarks and so on.
 
 ## Structure
@@ -30,19 +40,18 @@ Markdown-based, documents in this folder are used to render user-facing document
 
     doc
       |
+      |--- app.properties
       |
       |--- files (optional, directory)
       |      |
       |      |--- files related to documentation, e.g. scalability graph
       |      |--- ...
       |
-      |--- app.properties
-      |
-      |--- Description.md
+      |--- Description.md (Recommended)
       |
       |--- Usage.md (Optional)
       |
-      |--- Scalability (Optional)
+      |--- [other markdown file].md (Optional)
       ...
       ...
 
@@ -90,6 +99,13 @@ A markdown-formatted text file, describing how to use the software. Potentially 
 
 A markdown-formatted text file, outlining how well this particular application scales, and how to achieve good performance.
 
+##### *files* subdirectory
+
+This folder contains supplementary files that can be referenced from a generated documentation page. For example, to display an image do something like this:
+
+    #set( $RAW_URL = "https://raw.github.com/nesi/applications/master/${application.name}" )
+    #set( $DOC_FILE = "${RAW_URL}/doc/files/" )
+    [[${DOC_FILE}/filename.png]]
 
 ### install
 
