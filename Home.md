@@ -4,7 +4,7 @@ App-Org is a framework to manage, document and test applications installed on an
 
 ## Links
 
- - (*app-org* usage)[App Org script usage]
+ - [*app-org* usage](App Org script usage)
  - *app-org* source code
  - creating a template
  - example application repo
