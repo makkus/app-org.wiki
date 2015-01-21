@@ -1,8 +1,10 @@
 The app-org script contains functionality to manage an application repository structure, as well as createing summary and application specific documentation pages from templates.
 
+For install instructions, check out [app-org on github](https://github.com/makkus/app-org).
+
 Basic usage help:
 
-    app-org.py --help
+    app-org --help
 
 This page assumes you are using the default template to generate your documentation. If you want to create your own template, check out [link](TODO).
 
